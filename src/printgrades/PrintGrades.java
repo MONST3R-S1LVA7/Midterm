@@ -23,12 +23,9 @@ public class PrintGrades {
      */
     public static void main(String[] args) 
       {
-    Scanner in =new Scanner(System.in);
-    System.out.println("Enter the student grade code (a+,a,b+,c) in string");
-    String code = in.next();
-    Grades t= new Grades();
-    t.gradeDetail(code); 
+    Grades grades = new Grades();
+        grades.gradeDetail();
+    }
+
     }  // TODO code application logic here
-    
-   
-}
+
